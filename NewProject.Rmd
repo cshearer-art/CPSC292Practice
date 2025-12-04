@@ -11,7 +11,7 @@ plot(iris$Sepal.Length, iris$Sepal.Width,
      type = "p",
      xlab = "Sepal Length",
      ylab = "Sepal Width",
-     main = "Sepal Length vs Width")
+     main = "Sepal Length vs Width", col = "palegreen2")
 ```
 
 
