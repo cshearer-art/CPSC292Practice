@@ -7,7 +7,11 @@ output: html_notebook
 This is my practice notebook. 
 
 ```{r}
-plot()
+plot(iris$Sepal.Length, iris$Sepal.Width, 
+     type = "p",
+     xlab = "Sepal Length",
+     ylab = "Sepal Width",
+     main = "Sepal Length vs Width")
 ```
 
 
